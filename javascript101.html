@@ -1,7 +1,70 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>Student Grade </title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Grade</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #4f46e5, #7c3aed 50%, #db2777);
+      color: #1f2937;
+    }
+
+    h2 {
+      color: #ffffff;
+      font-size: 2rem;
+      letter-spacing: 1px;
+      margin-bottom: 20px;
+      text-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+      text-align: center;
+    }
+
+    #result {
+      width: 100%;
+      max-width: 420px;
+      background: #ffffff;
+      border-radius: 16px;
+      padding: 28px 30px;
+      line-height: 2;
+      font-size: 1.05rem;
+      box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+      border-top: 6px solid #4f46e5;
+    }
+
+    #result:empty {
+      display: none;
+    }
+
+    #result br {
+      display: block;
+      content: "";
+      margin-bottom: 4px;
+    }
+
+    @media (max-width: 480px) {
+      h2 {
+        font-size: 1.5rem;
+      }
+
+      #result {
+        padding: 20px;
+        font-size: 1rem;
+      }
+    }
+  </style>
 </head>
 <body>
   <h2>Student Grade Program</h2>
@@ -13,7 +76,7 @@
     var id = prompt("Enter student ID:");
     var department = prompt("Enter department:");
 
-    
+
     var subject1 = Number(prompt("Enter score for subject PYTHON (0-100):"));
     var subject2 = Number(prompt("Enter score for subject WEB DESIGNING (0-100):"));
     var subject3 = Number(prompt("Enter score for subject PHYSICS (0-100):"));
@@ -47,7 +110,7 @@
       grade = "F";
     }
 
-    
+
     var status;
     if (average >= 50) {
       status = "Pass";
@@ -55,7 +118,7 @@
       status = "Fail";
     }
 
-    
+
     document.getElementById("result").innerHTML =
       "Name: " + name + "<br>" +
       "ID: " + id + "<br>" +
